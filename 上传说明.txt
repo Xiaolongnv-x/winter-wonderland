@@ -1,0 +1,14 @@
+《雪镇点灯夜》上传 GitHub 步骤（3 步）
+
+1. 浏览器打开 github.com 并登录（Xiaolongnv-x），进入仓库 winter-wonderland
+   （直达：https://github.com/Xiaolongnv-x/winter-wonderland ）
+
+2. 点「Add file」→「Upload files」，把本包里的 雪镇点灯夜.html 拖进去（想放说明就一起拖 README-雪镇点灯夜.md），
+   底下 Commit changes 点一下（说明随意写，比如：新增：雪镇点灯夜），完成上传。
+
+3. 想要手机能直接在线玩：仓库页 → Settings → 左侧 Pages →
+   Branch 选 main、目录选 / (root) → Save。等一两分钟，
+   网址就是 https://xiaolongnv-x.github.io/winter-wonderland/雪镇点灯夜.html
+   把这个网址发给她就能玩；或者直接把 雪镇点灯夜.html 文件用微信传给她也一样能玩。
+
+改名字：记事本打开 雪镇点灯夜.html，搜 GIFT = ，改 to（她）和 from（你），保存即可。
